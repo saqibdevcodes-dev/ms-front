@@ -4,11 +4,11 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "node init && vite",
-    "build-type": "node init && run-p type-check \"build-only {@}\" --",
+    "dev": "vite",
+    "build-type": "run-p type-check \"build-only {@}\" --",
     "preview": "vite preview",
-    "build": "node init && vite build",
-    "build-only": "node init && vite build",
+    "build": "vite build",
+    "build-only": "vite build",
     "type-check": "vue-tsc --build --force",
     "lint": "eslint . --ext .vue,.js,.jsx,.cjs,.mjs,.ts,.tsx,.cts,.mts --fix --ignore-path .gitignore",
     "format": "prettier --write src/"
