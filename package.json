@@ -29,7 +29,7 @@
     "js-cookie": "^3.0.5",
     "jspdf": "^3.0.1",
     "jsvectormap": "^1.6.0",
-    "jszip": "^3.10.1",
+    "jszip": "^3.10.2",
     "maska": "^3.0.4",
     "pinia": "^2.1.7",
     "primeicons": "^7.0.0",
