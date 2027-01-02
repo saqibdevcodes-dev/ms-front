@@ -20,7 +20,7 @@
     "@vueuse/core": "^10.7.1",
     "ag-grid-vue3": "^32.2.2",
     "apexcharts": "^3.45.1",
-    "axios": "^1.7.7",
+    "axios": "^1.23.0",
     "echarts": "^5.6.0",
     "exceljs": "^4.4.0",
     "file-saver": "^2.0.5",
